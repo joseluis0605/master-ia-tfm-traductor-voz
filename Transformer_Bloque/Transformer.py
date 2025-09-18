@@ -57,6 +57,7 @@ class Transformer(nn.Module):
         src_mask = (entrada_encoder != 0).unsqueeze(1).unsqueeze(2)
         tgt_mask = (entrada_decoder != 0).unsqueeze(1).unsqueeze(3)
         seq_length = entrada_decoder.size(1)
+        device = entrada_decoder.device  # toma el dispositivo de la entrada
         nopeak_mask = (1 - torch.triu(torch.ones(1, seq_length, seq_length), diagonal=1)).bool()
         tgt_mask = tgt_mask & nopeak_mask
         return src_mask, tgt_mask
