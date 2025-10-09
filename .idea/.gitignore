@@ -1,8 +1,56 @@
-# Default ignored files
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pdb
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# === Machine Learning / Deep Learning ===
+*.pth
+*.pt
+*.h5
+*.hdf5
+*.ckpt
+*.joblib
+*.npy
+*.npz
+*.pkl
+*.model
+*.weights
+*.onnx
+
+# Large dataset or training output folders
+data/
+datasets/
+outputs/
+checkpoints/
+models/
+runs/
+results/
+
+# === PyCharm / IntelliJ ===
+/.idea/
 /shelf/
 /workspace.xml
-# Editor-based HTTP Client requests
 /httpRequests/
-# Datasource local storage ignored files
 /dataSources/
 /dataSources.local.xml
