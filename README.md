@@ -13,19 +13,27 @@ It combines speech recognition, machine translation using a custom Transformer m
 📈 Evaluation: Translation quality measured using the BLEU score.
 
 🏗️ Architecture
+
 The translation module is based on the Transformer architecture, composed of:
+
 Encoder: Captures the context of the input sentence.
+
 Decoder: Generates the translated output token by token.
+
 Multi-Head Attention and Feed-Forward Networks to model complex linguistic dependencies.
-Key Hyperparameters
-Parameter	Value
-d_model	512
-num_layers	6
-num_heads	8
-d_ff	2048
-dropout	0.1
-max_seq_length	128
-optimizer	Adam (lr=0.0001)
+
+| Parameter      | Value            |
+| -------------- | ---------------- |
+| d_model        | 512              |
+| num_layers     | 6                |
+| num_heads      | 8                |
+| d_ff           | 2048             |
+| dropout        | 0.1              |
+| max_seq_length | 128              |
+| optimizer      | Adam (lr=0.0001) |
+
+
+
 🧩 Training
 The model was trained on the English–Spanish parallel dataset from the University of California / European Parliament Corpus (~120,000 sentence pairs).
 BLEU Score Evolution
